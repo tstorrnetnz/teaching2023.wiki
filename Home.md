@@ -17,8 +17,10 @@ Python Revision
 | T1 W11 | GUI's (Part Two) |
 
 ### Resources for Term 1
-[How To THink Like  computer Scientist (Python) - PDF download]https://github.com/tstorrnetnz/teaching2023/blob/main/resources/thinkpython2.pdf
+[How To Think Like  computer Scientist (Python) - PDF download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/thinkpython2.pdf)
+
 [Otago University L2Python workbook](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Year12ProgPython2013.pdf)
+
 [Otago University L3 Python Workbook](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Year13PythonNov2013.pdf)
 
 
