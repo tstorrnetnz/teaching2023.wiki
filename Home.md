@@ -13,8 +13,7 @@ Python Revision
 | T1 W7 | Arrays, arraylists & hashmaps (collections) |
 | T1 W8 | Classes (Part 2)  |
 | T1 W9 | Reading & writing to/from files |
-| T1 W10 | GUI's (Part One) |
-| T1 W11 | GUI's (Part Two) |
+
 
 ### Resources for Term 1
 [ Think Python - How To Think Like  computer Scientist (Python) - PDF download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/thinkpython2.pdf)
@@ -27,6 +26,13 @@ Python Revision
 
 
 ## Term 2 Overview
+Python GUI's
+
+| Week | Content |
+| ---- | ------- |
+| T1 W10 | GUI's (Part One) |
+| T1 W11 | GUI's (Part Two) |
+
 Individual projects - assessment
 
 The 'big project' is an opportunity to design, plan and create a working programme for a stakeholder/client - and so demonstrate that you can use the skills gained so far in this course in a real-life context.
