@@ -6,8 +6,8 @@ Python Revision
 | ---- | ------- |
 | T1W1 | Variables, Operators & Turtles |
 | T1W2 | Functions, Conditionals, Fruitful functions |
-| T1W3 | Iteration (for/while loops) |
-| T1W4 | For/While (Loops) |
+| T1W3 | Functions, Conditionals, Fruitful functions continued |
+| T1W4 |Iteration (for/while loops) |
 | T1 W5 | Strings |
 | T1 W6 | Tuples & Lists |
 | T1 W7 | Files |
