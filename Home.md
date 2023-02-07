@@ -16,6 +16,12 @@ Python Revision
 | T1 W10 | GUI's (Part One) |
 | T1 W11 | GUI's (Part Two) |
 
+### Resources for Term 1
+How To Think Like a Computer Scientist
+Otago University L2 Workbook
+Otago University L3 Workbook
+
+
 ## Term 2 Overview
 Individual projects - assessment
 
