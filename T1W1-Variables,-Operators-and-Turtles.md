@@ -1,4 +1,6 @@
-We should be very familiar with variables such as integers, strings, doubles etc as well as operators such as addition, subtraction, multiplication, division and modulus. This week we will see how much you have remembered. In the "For you to do:" section you will be sent to a repl.it page that has instructions (click on the instructions  -L hand menu and then the Markdown tab - may also need to use the preview button.) Complete you answers in the repl - use comments to separate the answers.
+We should be very familiar with variables such as integers, strings, doubles etc as well as operators such as addition, subtraction, multiplication, division and modulus. This week we will see how much you have remembered.
+
+In the "For you to do:" section you will be sent to a repl.it page that has instructions (click on the instructions  -L hand menu and then the Markdown tab - may also need to use the preview button.) Complete you answers in the repl - use comments to separate the answers.
 
 We are also going to have a refresh about a few other aspects of Python Programming by completing the problems in the Turtles Repl - see below.
 
