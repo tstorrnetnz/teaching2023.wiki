@@ -5,7 +5,7 @@ Python Revision
 | Week | Content |
 | ---- | ------- |
 | T1W1 | Variables |
-| T1W2 | Strings |
+| T1W2 | Turtles |
 | T1W3 | If/Else |
 | T1W4 | For/While (Loops) |
 | T1 W5 | Methods/Modular Programming |
