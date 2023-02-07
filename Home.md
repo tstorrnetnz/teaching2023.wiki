@@ -16,9 +16,9 @@ Python Revision
 
 
 ### Resources for Term 1
-[ Think Python - How To Think Like  computer Scientist (Python) - PDF download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/thinkpython2.pdf)
+[ Learn Python the Right Way - How To Think Like  computer Scientist - PDF download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/learn-python-the-right-way.pdf)
 
-[Think Python web site](https://greenteapress.com/wp/think-python-2e/)
+[Learn Python the Right Way web site](https://learnpythontherightway.com/), includes interactive website etc.
 
 [Otago University L2Python workbook - PDF Download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Year12ProgPython2013.pdf)
 
