@@ -1,1 +1,1 @@
-continued
+The work from last week may take two weeks to complete - how did it go?
