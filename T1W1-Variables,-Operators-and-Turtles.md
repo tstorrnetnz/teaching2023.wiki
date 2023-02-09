@@ -6,8 +6,9 @@ We are also going to have a refresh about a few other aspects of Python Programm
 
 ## For you to do:
 
-[Repl for variable and operators](https://replit.com/@L3python2023/Chapter-2-Variables-expressions-and-statements#main.py)
-[Repl for Turtle problems](https://replit.com/@L3python2023/Chapter-3-Hello-little-turtles)
+First [Repl for variable and operators](https://replit.com/@L3python2023/Chapter-2-Variables-expressions-and-statements#main.py)
+
+Next [Repl for Turtle problems](https://replit.com/@L3python2023/Chapter-3-Hello-little-turtles)
 
 ### Variables and Operators
 
