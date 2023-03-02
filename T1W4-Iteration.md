@@ -1,10 +1,11 @@
-Iteration
+## Iteration
 
 You should be familiar with two types of loops, for and while.
 
 By the way, iteration means to perform something again and again.
 
-[Chapter 7 ](https://replit.com/@L3python2023/Chapter-7-Iteration#main.py) will help you revise iteration.
+
+The problems for you to do this week [can be found in this repl](https://replit.com/@L3python2023/Chapter-7-Iteration) and the supporting material in [Chapter 7 ](https://replit.com/@L3python2023/Chapter-7-Iteration#main.py) will help you revise iteration.
 
 Here are the repls that I used in teaching:
 
