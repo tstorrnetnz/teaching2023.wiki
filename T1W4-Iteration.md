@@ -11,5 +11,5 @@ I have reduced the number of questions to essential ones only.
 
 Here are the repls that I used in teaching:
 
-1. [Example of for and while loops incuding unit tests](https://replit.com/@trevorstorr/iterationexamples-teacher#main.py)
+1. [Example of for and while loops including unit tests](https://replit.com/@trevorstorr/iterationexamples-teacher#main.py)
 1. [Example of while loop used for input testing](https://replit.com/@trevorstorr/inputwhile#main.py)
