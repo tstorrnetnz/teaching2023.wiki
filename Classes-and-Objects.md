@@ -8,4 +8,6 @@ We will look at Classes and Objects over two weeks.
 
 For you to do
 
-[Chapter 15](https://learnpythontherightway.com/chapter/chapter-15.html) of LPTRW has a reasonable introduction to this topic. The problems for this week 
+[Chapter 15](https://learnpythontherightway.com/chapter/chapter-15.html) of LPTRW has a reasonable introduction to this topic.
+
+I have [made a repl that shows how a car class can be used to store data](https://replit.com/@trevorstorr/CarsClassBetter#main.py), including the use of setter and getter methods.
