@@ -6,8 +6,14 @@ Object Orientated Programming (OOP) is the name given to programming that uses c
 
 We will look at Classes and Objects over two weeks.
 
-For you to do
+## For you to do
 
 [Chapter 15](https://learnpythontherightway.com/chapter/chapter-15.html) of LPTRW has a reasonable introduction to this topic.
 
 I have [made a repl that shows how a car class can be used to store data](https://replit.com/@trevorstorr/CarsClassBetter#main.py), including the use of setter and getter methods.
+
+Using this repl as a guide:
+1. Create a person class that includes at least five fields (variables), setter and getter methods.
+1. Create three instances (people). Use the setter and getter methods to change the values in your people.
+1. Repeat this for books - have at least five books and include the relevant details. Change the values of some of the books.
+
