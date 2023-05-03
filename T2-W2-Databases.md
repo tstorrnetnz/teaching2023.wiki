@@ -19,3 +19,9 @@ Python can be used to process data and HTML used to display the data - this will
 To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, it can be made using [SQLite Studio](https://sqlitestudio.pl/) - which will need to downloaded on to the computer you use.
 
 The [Github wiki for SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/wiki) and [various Youtube videos](https://www.youtube.com/results?search_query=sqlitestudio) will help you get started with this.
+
+Try designing and creating two databases:
+1. A database for a music collection for friends to share music
+1. A database for a library that lends out books
+
+Don't make them too complicated!
