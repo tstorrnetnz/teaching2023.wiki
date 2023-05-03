@@ -5,4 +5,5 @@ When designed correctly, a database can manage complex information easily. Repl 
 Background Theory
 
 The couple of videos below describe what a relational database is. You will need to watch these, so that you can begin to decide if they will be useful to you.
+
 [Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw)
