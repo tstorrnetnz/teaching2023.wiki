@@ -6,7 +6,7 @@ Background Theory
 
 The couple of videos below describe what a relational database is. You will need to watch these, so that you can begin to decide if they will be useful to you.
 
-[ Flat File vs Relational Database Models ](https://www.youtube.com/watch?v=B-l3VQuxYrs)
+[ Flat File vs Relational Database Models ](https://www.youtube.com/watch?v=B-l3VQuxYrs) (2 mins)
 
-[Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw)
+[Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw) (5 mins)
 
