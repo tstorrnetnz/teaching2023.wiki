@@ -10,3 +10,6 @@ The couple of videos below describe what a relational database is. You will need
 
 [Relational Database Concepts](https://www.youtube.com/watch?v=NvrpuBAMddw) (5 mins)
 
+## Using a database with Python and HTML
+
+Python can be used to process data and HTML used to display the data - this will be the basis of your project. [This great tutorial](https://docs.google.com/document/d/1bM1MES_27XFF7hoHZEr7GCqr2WogTSGDEYFBxDf7z5g/edit#heading=h.7b9b5zyrfapf) shows the basics of how this works.
