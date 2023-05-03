@@ -13,3 +13,9 @@ The couple of videos below describe what a relational database is. You will need
 ## Using a database with Python and HTML
 
 Python can be used to process data and HTML used to display the data - this will be the basis of your project. [This great tutorial](https://docs.google.com/document/d/1bM1MES_27XFF7hoHZEr7GCqr2WogTSGDEYFBxDf7z5g/edit#heading=h.7b9b5zyrfapf) shows the basics of how this works.
+
+## Practice databases
+
+To make even the most simple database will require you to think carefully about your data. This includes what tables and fields and how they are related. Once you have designed your database, it can be made using [SQLite Studio](https://sqlitestudio.pl/) - which will need to downloaded on to the computer you use.
+
+The [Github wiki for SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/wiki) and [various Youtube videos](https://www.youtube.com/results?search_query=sqlitestudio) will help you get started with this.
