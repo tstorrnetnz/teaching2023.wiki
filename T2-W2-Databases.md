@@ -1,1 +1,1 @@
-Your project
+Your project will store data in some form or other. For example, you may include details of people, orders, things (books, cars, etc). We have already learned about using CSV/TXT files to store data. Databases are a more complex, but possibly more useful way to store and access data - depending on your need.
