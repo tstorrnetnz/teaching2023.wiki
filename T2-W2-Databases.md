@@ -25,3 +25,9 @@ Try designing and creating two databases:
 1. A database for a library that lends out books
 
 Don't make them too complicated!
+
+## Repl.it Databases
+
+Repl.it also has its own database, though it is quite simple.
+
+There is a [useful page about this including a tutorial](https://docs.replit.com/hosting/databases/replit-database) that you should do.
