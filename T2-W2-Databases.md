@@ -49,8 +49,14 @@ Tutorial URL [https://www.youtube.com/watch?v=AKQ3XEDI9Mw](https://www.youtube.c
 A few changes to the code - the imports should look like below
 
 `from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR`
+
+
 `from sqlalchemy.orm import declarative_base  //change here`
+
+
 `from sqlalchemy.orm import sessionmaker`
 
 Watch out for indentation in the People class.
+
+You will need to delete the database file between each run of the program.
 
