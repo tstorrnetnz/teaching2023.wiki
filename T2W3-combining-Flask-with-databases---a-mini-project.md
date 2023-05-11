@@ -3,3 +3,9 @@ We are very close to being able to make a working project. So far we have:
 1. Learned about L3 Python including classes and reading/writing to files
 1. Followed a tutorial that used Flask and a SQLite database to read data from the database and display it on web pages in Repl. [Python Flask tutorial](https://docs.google.com/document/d/1bM1MES_27XFF7hoHZEr7GCqr2WogTSGDEYFBxDf7z5g/edit#heading=h.7b9b5zyrfapf)
 1. Followed a tutorial on SQLAlchemy that allows you to create and manage a SQL database using only Python code, as well as create objects (of classes from entries in the database). [Link to SQL notes here.](https://github.com/tstorrnetnz/teaching2023/wiki/T2-W2-Databases#sqlalchemy)
+1. Learned a little bit about managing code using Github.
+
+To be ready for your assessment we also need to be able to:
+1. Take input from a web page so that it changes/edits data in the database.
+1. Use more complex web page design
+1. Improve our project management skills
