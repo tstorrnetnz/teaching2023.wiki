@@ -1,3 +1,5 @@
+## Introduction
+
 We are very close to being able to make a working project. So far we have:
 1. Revised L2 Python
 1. Learned about L3 Python including classes and reading/writing to files
