@@ -11,3 +11,11 @@ To be ready for your assessment we also need to be able to:
 1. Take input from a web page so that it changes/edits data in the database.
 1. Use more complex web page design
 1. Improve our project management skills
+
+## Combining Flask and SQLAlchemy
+
+The Flask tutorial was useful - but used an externally created database. The SQlAlchemy tutorial created a database, but was not connected to website (Graphical User Interface, or GUI). We are going to combine these two together into a mini-project - later we will add the ability to edit the data.
+
+## For you to do
+
+To do this you **must have first completed** both the Python Flask tutorial and the SQLAlchemy tutorial.
