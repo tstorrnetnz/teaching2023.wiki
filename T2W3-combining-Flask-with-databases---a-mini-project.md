@@ -20,7 +20,7 @@ The Flask tutorial was useful - but used an externally created database. The SQl
 
 To do this you **must have first completed** both the Python Flask tutorial and the SQLAlchemy tutorial.
 
-Rather than giving individual steps, your task is to create a new repl that combines the best of the Flask tutorial and the SQLAlchemy tutorial. The data will be about 5 people and the things they own. The data can be found in this file.
+Rather than giving individual steps, your task is to create a new repl that combines the best of the Flask tutorial and the SQLAlchemy tutorial. The data will be about 5 people and the things they own. [The data can be found in this file.](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Data%20for%20flask-sqlalcemy%20exercise.txt)
 
 Your Repl needs:
 
