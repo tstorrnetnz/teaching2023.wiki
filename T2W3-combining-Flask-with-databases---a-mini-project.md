@@ -26,3 +26,5 @@ Your Repl needs:
 
 1. A database created using SQLAlchemy, the tables need to be people and things
 1. The program needs to check if the database already exists - [this Repl](https://replit.com/@trevorstorr/sqlalchemytestmodified) is an example of how to do that. The comments at the top explain it.
+1. You need to display 4 pages - A title page, a page called people that lists the data about the people (separately), a page called things that lists the things (separately) and a page called 'who owns what' that lists the objects that each person owns
+1. All the data needs to come from database queries, not hard coded!
