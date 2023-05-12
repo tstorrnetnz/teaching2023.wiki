@@ -24,8 +24,16 @@ Rather than giving individual steps, your task is to create a new repl that comb
 
 Your Repl needs:
 
-1. A database created using SQLAlchemy, the tables need to be people and things
+1. A database created using SQLAlchemy, the tables need to be people and things.
 1. The program needs to check if the database already exists - [this Repl](https://replit.com/@trevorstorr/sqlalchemytestmodified) is an example of how to do that. The comments at the top explain it.
 1. You need to display 4 pages - A title page, a page called people that lists the data about the people (separately), a page called things that lists the things (separately) and a page called 'who owns what' that lists the objects that each person owns
 1. All the data needs to come from database queries, not hard coded!
 1. It would be nice - but not essential - to have the people and object classes as separate files.
+
+This is how I would do this, but you may think otherwise.
+* Make the basic pages in Flask but with no database entries
+* Create the people and object class
+* In the main.py use SQLAlchemy to create the database and an if/else to not throw an error when rerunning the program
+* Add the code to display the data from the database into the correct pages you created earlier
+
+Good luck!
