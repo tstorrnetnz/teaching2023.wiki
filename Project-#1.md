@@ -6,7 +6,7 @@ The project is assessed using 2 internally assessed Achievement Standards:
 | 91906 | Use complex programming techniques to develop a computer program | 6 credits | [Internal (NZQA)](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91906.pdf) |
 | 91907 | Use complex processes to develop a digital technologies outcome | 6 credits | [Internal (NZQA)](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91907.pdf) |
 
-The due date for the project is **Friday 12 August 2022**.
+The due date for the project is **Friday 18 August 2022**.
 
 The assessment can be found [can be found here.](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/DTHM_3_7A_3_8A_2023_student_version.pdf)
 
