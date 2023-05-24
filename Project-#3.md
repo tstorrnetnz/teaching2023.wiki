@@ -6,4 +6,5 @@ Github is used for saving different versions of your code. This means that if yo
 
 Repl [has a useful guide to linking with Github.](https://docs.replit.com/category/using-git-on-replit)
 
-1. The first step is to [connect and import a repository.](https://docs.replit.com/programming-ide/using-git-on-replit/connect-github-to-replit) You will need to follow these instructions (obviously use your github username/password) and import _the repository that I created and shared with you made just for this assessment_. E.g.Fname_LnameDT2023 .
+1. The first step is to [connect Replit to Github.](https://docs.replit.com/programming-ide/using-git-on-replit/connect-github-to-replit) You will need to follow these instructions (obviously use your github username/password).
+1. Next, import the repository that I created and shared with you made just for this assessment_. E.g.Fname_LnameDT2023 [by following these instructions.](https://docs.replit.com/programming-ide/using-git-on-replit/import-repository)
