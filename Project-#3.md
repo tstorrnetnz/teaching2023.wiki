@@ -7,4 +7,7 @@ Github is used for saving different versions of your code. This means that if yo
 Repl [has a useful guide to linking with Github.](https://docs.replit.com/category/using-git-on-replit)
 
 1. The first step is to [connect Replit to Github.](https://docs.replit.com/programming-ide/using-git-on-replit/connect-github-to-replit) You will need to follow these instructions (obviously use your github username/password).
-1. Next, import the repository that I created and shared with you made just for this assessment_. E.g.Fname_LnameDT2023 [by following these instructions.](https://docs.replit.com/programming-ide/using-git-on-replit/import-repository)
+1. Next, create a repl for your project - give it a sensible name!
+1. Then write just one line of comment (so that we have something to save - also called commit or push to Github)
+1. Finally using the [Github pane within replit](https://docs.replit.com/programming-ide/using-git-on-replit/use-gui) connect your current repl to your projects repository in Github, by pasting the URL of your Github repository in the appropriate place.
+1. Use the Github pane to make a commit to Github.
