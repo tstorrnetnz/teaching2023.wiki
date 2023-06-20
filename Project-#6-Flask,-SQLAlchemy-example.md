@@ -22,5 +22,10 @@ What has not been done (but should be OK to do):
 * Use of any images in the database
 
 ![Screenshot from 2023-06-21 11-23-54](https://github.com/tstorrnetnz/teaching2023/assets/17152303/467a99d7-ff68-4126-b192-a6932e2d6e3f)
+Selecting which person to edit.
+
 ![Screenshot from 2023-06-21 11-24-29](https://github.com/tstorrnetnz/teaching2023/assets/17152303/fc8855ad-0d4d-4140-a35e-9339281601bf)
+The correct person is selected and details retrieved from the database. Any edited values will be saved (or the person deleted).
+
 ![Screenshot from 2023-06-21 11-25-04](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cc02a030-49b3-4967-b5c0-93c6cf4f00ba)
+Displays a list of the people,to confirm the details have been changed.
