@@ -2,6 +2,9 @@
 
 [People and Things on Replit](https://replit.com/@trevorstorr/PeopleThingsv2-edit#main.py)
 
+The replit code has comments to help you understand what has been done, and how the code works. Some methods that you will find useful are:
+* edit_person - shows an example of redirecting to another page based on an if statement
+* update - shows how to update a record using SQLAlchemy, and also delete a record.
 
 This is an example of using Flask and SQLAlchemy of some of the skills that you will need for your project.
 **It is not an example project!**
