@@ -20,3 +20,7 @@ What has not been done (but should be OK to do):
 * Change the relationships between people and things
 * Validation of any data that is entered
 * Use of any images in the database
+
+![Screenshot from 2023-06-21 11-23-54](https://github.com/tstorrnetnz/teaching2023/assets/17152303/467a99d7-ff68-4126-b192-a6932e2d6e3f)
+![Screenshot from 2023-06-21 11-24-29](https://github.com/tstorrnetnz/teaching2023/assets/17152303/fc8855ad-0d4d-4140-a35e-9339281601bf)
+![Screenshot from 2023-06-21 11-25-04](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cc02a030-49b3-4967-b5c0-93c6cf4f00ba)
