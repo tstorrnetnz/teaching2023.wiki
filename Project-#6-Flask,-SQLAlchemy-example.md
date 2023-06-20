@@ -31,4 +31,4 @@ The correct person is selected and details retrieved from the database. Any edit
 
 ![Screenshot from 2023-06-21 11-25-04](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cc02a030-49b3-4967-b5c0-93c6cf4f00ba)
 
-Displays a list of the people,to confirm the details have been changed.
+Displays a list of the people, to confirm the details have been changed.
