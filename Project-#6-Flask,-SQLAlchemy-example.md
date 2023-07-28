@@ -47,10 +47,10 @@ There is a reasonably well commented example of this technique in this repl [SQL
 
 Some additional imports are necessary:
 
-`from io import BytesIO
+`from io import BytesIO`
 
-from flask import Flask, render_template, request, send_file, Response
+`from flask import Flask, render_template, request, send_file, Response`
 
-from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR, Text, LargeBinary, update
+`from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR, Text, LargeBinary, update`
 
-from werkzeug.utils import secure_filename`
+`from werkzeug.utils import secure_filename`
