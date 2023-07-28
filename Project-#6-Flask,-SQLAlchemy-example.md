@@ -54,3 +54,5 @@ Some additional imports are necessary:
 `from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR, Text, LargeBinary, update`
 
 `from werkzeug.utils import secure_filename`
+
+The uploaded image is stored in the database as an instance of the Upload class. You may wish to rename this Image class. You could create a one-to-one or one-to-many relationship for associating images with other items in your database. You could also include image captions/alt text as fields for the image. You could even have as image as a direct field in for example a person class. In this example the image is accessed by pointing your browser at the repls URL and adding /download/1  or /download/2 to the URL. The image could easily be passed using the template render technique we have used previously.
