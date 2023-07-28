@@ -32,3 +32,21 @@ The correct person is selected and details retrieved from the database. Any edit
 ![Screenshot from 2023-06-21 11-25-04](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cc02a030-49b3-4967-b5c0-93c6cf4f00ba)
 
 Displays a list of the people, to confirm the details have been changed.
+
+## Adding images in Flask
+
+There are at least 2 ways of adding images to your Python-Flask project:
+1. Storing the image itself as a binary blob in a class in your database
+1. Uploading an image to a folder and storing the link/URL to the image in the database
+
+## Storing images in the database
+
+The advantages of this method are that you do not have to worry about image URLs or the image being mistakenly deleted. One concern though is database performance - which should not be a problem for our small databases.
+
+There is a reasonably well commented example of this technique in this repl [SQLAlchemy Images](https://replit.com/@trevorstorr/sqlalchemy-images#main.py)
+
+Some additional imports are necessary:
+`from io import BytesIO`
+`from flask import Flask, render_template, request, send_file, Response`
+`from sqlalchemy import create_engine, ForeignKey, Column, String, Integer,CHAR, Text, LargeBinary, update`
+`from werkzeug.utils import secure_filename`
