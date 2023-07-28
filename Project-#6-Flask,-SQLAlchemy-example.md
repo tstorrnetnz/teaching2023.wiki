@@ -56,3 +56,8 @@ Some additional imports are necessary:
 `from werkzeug.utils import secure_filename`
 
 The uploaded image is stored in the database as an instance of the Upload class. You may wish to rename this Image class. You could create a one-to-one or one-to-many relationship for associating images with other items in your database. You could also include image captions/alt text as fields for the image. You could even have as image as a direct field in for example a person class. In this example the image is accessed by pointing your browser at the repls URL and adding /download/1  or /download/2 to the URL. The image could easily be passed using the template render technique we have used previously.
+
+
+![Screenshot from 2023-07-28 14-25-33](https://github.com/tstorrnetnz/teaching2023/assets/17152303/5d5fb557-74ae-4d9c-8d6d-e55fb55121c2)
+![Screenshot from 2023-07-28 14-26-12](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cf8b8f6b-540f-43ae-afdb-86d42283f5c2)
+![Screenshot from 2023-07-28 14-26-59](https://github.com/tstorrnetnz/teaching2023/assets/17152303/d0cf567a-a2a2-4690-b2c6-ee3e38469919)
