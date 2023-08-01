@@ -70,6 +70,7 @@ The uploaded image is stored in the database as an instance of the Upload class.
 This was pieced together from a wide-range of resources including:
 * [SQLALchemy: One to many-relationships](https://wahlstrand.dev/posts/2022-03-07-one-to-many/)
 * [Inserting new records with one-to-many relationship in sqlalchemy](https://stackoverflow.com/questions/16433338/inserting-new-records-with-one-to-many-relationship-in-sqlalchemy)
+* [How to query a one to many/many to many relationship in Flask SQL Alchemy?](https://stackoverflow.com/questions/39206298/how-to-query-a-one-to-many-many-to-many-relationship-in-flask-sql-alchemy)
 * [SQLAlchemy+Flask Many to one relationship](https://stackoverflow.com/questions/35753102/sqlalchemyflask-many-to-one-relationship)
 * [Create One To Many Database Relationship - Flask Fridays #28](https://www.youtube.com/watch?v=mwjrtntk0PE)
 * [Creating One-To-Many Relationships in Flask-SQLAlchemy](https://www.youtube.com/watch?v=VVX7JIWx-ss)
