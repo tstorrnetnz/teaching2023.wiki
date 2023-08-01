@@ -61,3 +61,8 @@ The uploaded image is stored in the database as an instance of the Upload class.
 ![Screenshot from 2023-07-28 14-25-33](https://github.com/tstorrnetnz/teaching2023/assets/17152303/5d5fb557-74ae-4d9c-8d6d-e55fb55121c2)
 ![Screenshot from 2023-07-28 14-26-12](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cf8b8f6b-540f-43ae-afdb-86d42283f5c2)
 ![Screenshot from 2023-07-28 14-26-59](https://github.com/tstorrnetnz/teaching2023/assets/17152303/d0cf567a-a2a2-4690-b2c6-ee3e38469919)
+
+ ## One-to-Many Relationships
+
+
+So far our database has had one-to-one relationships (e.g. one thing has just one owner). Sometimes though we need to make use of one-to-many relationships. For example think of someone using (or borrowing) the things in our database, where someone can use more than one thing at a time. In this case we have a one (person)-to-one (thing) relationship for owning and a one (person)-to-many (things) relationship for using. We can make our database do this using SQLAlchemy.
