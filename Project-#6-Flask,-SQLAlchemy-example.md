@@ -74,5 +74,25 @@ In this example we are going to create a Column in the People class that holds a
 1. Ensure you have relationship as an import
 `from sqlalchemy.orm import declarative_base, relationship`
 1. Move the whole of the Thing class so that it is before the Person class. This is because we reference the Thing class from the Person class - and cannot do this if we have it after the Person class!
-1. In the Thing class add an extra table called things_used as follows: 
+1. In the Person class add an extra table called things_used as follows: 
 `things_used = relationship('Thing', foreign_keys=[Thing.user_id],backref='user', lazy='dynamic')` Relationship indicates that what follows is a relationship! Thing means it is a relationship with the Thing class, foreign_keys=[Thing.user_id] indicates that the key is in the user_id column of the Thing (this is needed in our particular case as we also have a foreign key for owner), backref-'user' creates a two-way relationship with the Thing class and lazy=dynamic reloads the database after every query (good for small databases where data might change).
+1. In the Thing class add an extra table as follows:
+`user_id = Column(Integer, ForeignKey('people.ssn'))`
+
+Your Thing tables should now look like this:
+
+![Screenshot from 2023-08-01 14-43-03](https://github.com/tstorrnetnz/teaching2023/assets/17152303/a12cb932-9755-4d40-832e-b8a2a3a99bc2)
+
+And your Person tables like this:
+
+![Screenshot from 2023-08-01 14-44-27](https://github.com/tstorrnetnz/teaching2023/assets/17152303/a53a33bd-5b26-40f1-a7ea-d56a44eadad5)
+
+You will also need to create a route and page for "Who uses what" as well as menu options for this. The query to get the information is simply `results=session.query(Person).all()` because we want to get all the people. In the 'test' code we use a couple of for loops to go through the people and then the list of things they used (lines are commented to show this).
+
+The HTML page also has a similar loop within a loop to display the things used for each person.
+
+Finally, I added multiple things used to the first two people on lines 123-4 using
+
+`p1.things_used = [t1,t3,t5]`
+
+`p2.things_used = [t2,t4,t6]`
