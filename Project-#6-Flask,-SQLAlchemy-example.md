@@ -64,5 +64,12 @@ The uploaded image is stored in the database as an instance of the Upload class.
 
  ## One-to-Many Relationships
 
+[Link to one-tomany Repl](https://replit.com/@trevorstorr/PeopleThingsv3-one-to-many#main.py)
+
 
 So far our database has had one-to-one relationships (e.g. one thing has just one owner). Sometimes though we need to make use of one-to-many relationships. For example think of someone using (or borrowing) the things in our database, where someone can use more than one thing at a time. In this case we have a one (person)-to-one (thing) relationship for owning and a one (person)-to-many (things) relationship for using. We can make our database do this using SQLAlchemy.
+
+In this example we are going to create a Column in the People class that holds a list of Things that the person is using. This uses something called relationships.
+
+1. Ensure you have relationship as an import
+`from sqlalchemy.orm import declarative_base, relationship`
