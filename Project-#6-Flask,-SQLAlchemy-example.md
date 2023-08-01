@@ -73,3 +73,6 @@ In this example we are going to create a Column in the People class that holds a
 
 1. Ensure you have relationship as an import
 `from sqlalchemy.orm import declarative_base, relationship`
+1. Move the whole of the Thing class so that it is before the People class. This is because we reference the Thing class from the People class - and cannot do this if we have it after the People class!
+1. In the Thing class add an extra table called things_used as follows: 
+`things_used = relationship('Thing', foreign_keys=[Thing.user_id],backref='user', lazy='dynamic')`
