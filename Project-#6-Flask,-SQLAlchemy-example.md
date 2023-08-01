@@ -64,7 +64,23 @@ The uploaded image is stored in the database as an instance of the Upload class.
 
  ## One-to-Many Relationships
 
-[Link to one-tomany Repl](https://replit.com/@trevorstorr/PeopleThingsv3-one-to-many#main.py)
+[Link to one-to-many Repl](https://replit.com/@trevorstorr/PeopleThingsv3-one-to-many#main.py)
+
+### Resources
+This was pieced together from a wide-range of resources including:
+* [SQLALchemy: One to many-relationships](https://wahlstrand.dev/posts/2022-03-07-one-to-many/)
+* [Inserting new records with one-to-many relationship in sqlalchemy](https://stackoverflow.com/questions/16433338/inserting-new-records-with-one-to-many-relationship-in-sqlalchemy)
+* [SQLAlchemy+Flask Many to one relationship](https://stackoverflow.com/questions/35753102/sqlalchemyflask-many-to-one-relationship)
+* [Create One To Many Database Relationship - Flask Fridays #28](https://www.youtube.com/watch?v=mwjrtntk0PE)
+* [Creating One-To-Many Relationships in Flask-SQLAlchemy](https://www.youtube.com/watch?v=VVX7JIWx-ss)
+
+Some things to look out for when you research your own - many tutorials use a db model class structure that looks like this:
+
+`message = db.Column('message', db.String)`
+
+But we have used a session based structure:
+
+`message = Column('message', String)`
 
 
 So far our database has had one-to-one relationships (e.g. one thing has just one owner). Sometimes though we need to make use of one-to-many relationships. For example think of someone using (or borrowing) the things in our database, where someone can use more than one thing at a time. In this case we have a one (person)-to-one (thing) relationship for owning and a one (person)-to-many (things) relationship for using. We can make our database do this using SQLAlchemy.
