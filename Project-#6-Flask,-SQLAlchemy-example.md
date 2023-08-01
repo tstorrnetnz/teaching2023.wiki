@@ -96,3 +96,7 @@ Finally, I added multiple things used to the first two people on lines 123-4 usi
 `p1.things_used = [t1,t3,t5]`
 
 `p2.things_used = [t2,t4,t6]`
+
+This is the output:
+
+![Screenshot from 2023-08-01 14-53-03](https://github.com/tstorrnetnz/teaching2023/assets/17152303/3fe5a1c3-4acc-4776-9447-1071b7c92d9f)
