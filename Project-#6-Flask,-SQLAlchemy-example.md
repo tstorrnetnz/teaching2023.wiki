@@ -99,4 +99,5 @@ Finally, I added multiple things used to the first two people on lines 123-4 usi
 
 This is the output:
 
-![Screenshot from 2023-08-01 14-53-03](https://github.com/tstorrnetnz/teaching2023/assets/17152303/3fe5a1c3-4acc-4776-9447-1071b7c92d9f)
+
+![Screenshot from 2023-08-01 15-01-21](https://github.com/tstorrnetnz/teaching2023/assets/17152303/a7ffb72b-5bbb-4509-b1d5-db272e9a8916)
