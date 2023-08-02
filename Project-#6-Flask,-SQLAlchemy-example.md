@@ -108,7 +108,7 @@ You will also need to create a route and page for "Who uses what" as well as men
 
 The HTML page also has a similar loop within a loop to display the things used for each person.
 
-Finally, I added multiple things used to the first two people on lines 123-4 using
+Finally, I added multiple things used to the first two people on lines 136-7 using
 
 `p1.things_used = [t1,t3,t5]`
 
