@@ -102,9 +102,16 @@ Example using a loop below:
 ```
 1. The add person page has the image upload html added
 `<input type="file" name="image">`
-![Screenshot from 2023-08-11 10-47-06](https://github.com/tstorrnetnz/teaching2023/assets/17152303/6a2bad25-de48-47b1-a2dd-f7c034b6e2e5)
+
+
+![Screenshot from 2023-08-11 10-51-17](https://github.com/tstorrnetnz/teaching2023/assets/17152303/506dc8c2-3bc6-45c9-91ea-7ffab72ae7b0)
+
+
 Image button on add_person.
-![Screenshot from 2023-08-11 10-49-00](https://github.com/tstorrnetnz/teaching2023/assets/17152303/58dd935f-6572-490c-98ad-ed1be7dc6dd5)
+
+
+![Screenshot from 2023-08-11 10-51-42](https://github.com/tstorrnetnz/teaching2023/assets/17152303/d3330d42-b074-4376-a9df-fbb7e6658180)
+
 
 Person displayed on the people page
  
