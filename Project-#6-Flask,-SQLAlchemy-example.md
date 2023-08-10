@@ -62,7 +62,13 @@ The uploaded image is stored in the database as an instance of the Upload class.
 ![Screenshot from 2023-07-28 14-26-12](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cf8b8f6b-540f-43ae-afdb-86d42283f5c2)
 ![Screenshot from 2023-07-28 14-26-59](https://github.com/tstorrnetnz/teaching2023/assets/17152303/d0cf567a-a2a2-4690-b2c6-ee3e38469919)
 
- ## One-to-Many Relationships
+## Storing images in an uploads folder
+
+In this method, images are stored in a dedicated folder and the url (location) of the image stored as a separate field in the database, as part of the person class.
+
+There is a reasonably well commented example of this technique in this repl [SQLAlchemy Images in a folder](https://replit.com/@trevorstorr/PeopleThingsv2-images-in-folder#main.py)
+ 
+## One-to-Many Relationships
 
 [Link to one-to-many Repl](https://replit.com/@trevorstorr/PeopleThingsv3-one-to-many#main.py)
 
