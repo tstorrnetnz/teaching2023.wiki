@@ -66,7 +66,23 @@ The uploaded image is stored in the database as an instance of the Upload class.
 
 In this method, images are stored in a dedicated folder and the url (location) of the image stored as a separate field in the database, as part of the person class.
 
-There is a reasonably well commented example of this technique in this repl [SQLAlchemy Images in a folder](https://replit.com/@trevorstorr/PeopleThingsv2-images-in-folder#main.py)
+There is a reasonably well commented example of this technique in this repl [SQLAlchemy Images in a folder](https://replit.com/@trevorstorr/PeopleThingsv2-images-in-folder#main.py).
+
+1. The person class needs a column adding for the url `url = Column("imageURL", String(255))#url of image`
+1. The constructor has url added - but we give it a default value of "None" so that we can create people without an image. None is a special type that is 'nothing' - different from "" which is an empty String `def __init__(self, ssn, first, last, gender, age, url=None):`
+1. We also add a get_url method 
+
+   ```
+   def get_url(self):
+   return self.url
+   ```
+1. In the add a person route we need to add code to process an image and create a person including the url
+    ```
+    image = request.files['image']
+    image_url = secure_filename(image.filename)
+    image.save(os.path.join('static/uploads', image_url))
+    ```
+
  
 ## One-to-Many Relationships
 
