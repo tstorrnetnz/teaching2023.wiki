@@ -82,7 +82,31 @@ There is a reasonably well commented example of this technique in this repl [SQL
     image_url = secure_filename(image.filename)
     image.save(os.path.join('static/uploads', image_url))
     ```
+1. When we add the newly created person, make sure we include the url parameter
+`p = Person(ssn, first_name, last_name, gender, age, image_url)#add image url`
+1. Create two folders static and uploads (uploads inside static) Case sensitive!
+1. In the people.html file, we add extra code to loop through any images when we visit the people page.
+```
+Example using a loop below:
+  {# Jinja loop, almost like Python #}
+  {# set - used to create a variable #}
+  {# if is string - is used as not all the url variables have a value #}
+  {# {{url}}  is used to access the the url} #}
+    {% for result in query_results %}
+        <li>{{ result}}</li>
+  {% if result.get_url() is string%}
+  {% set url =  "/static/uploads/" + result.get_url() %}
+  <img src= {{url}} alt="my image" width="120" height="180" />
+  {% endif %}
+    {% endfor %}
+```
+1. The add person page has the image upload html added
+`<input type="file" name="image">`
+![Screenshot from 2023-08-11 10-47-06](https://github.com/tstorrnetnz/teaching2023/assets/17152303/6a2bad25-de48-47b1-a2dd-f7c034b6e2e5)
+Image button on add_person.
+![Screenshot from 2023-08-11 10-49-00](https://github.com/tstorrnetnz/teaching2023/assets/17152303/58dd935f-6572-490c-98ad-ed1be7dc6dd5)
 
+Person displayed on the people page
  
 ## One-to-Many Relationships
 
