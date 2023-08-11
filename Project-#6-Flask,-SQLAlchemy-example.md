@@ -102,6 +102,10 @@ Example using a loop below:
 ```
 1. The add person page has the image upload html added
 `<input type="file" name="image">`
+![Screenshot from 2023-08-11 15-08-43](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cb25cd9e-adba-44c4-aaef-f38f30d546ad)
+
+Image of folder structure
+
 
 
 ![Screenshot from 2023-08-11 10-51-17](https://github.com/tstorrnetnz/teaching2023/assets/17152303/506dc8c2-3bc6-45c9-91ea-7ffab72ae7b0)
