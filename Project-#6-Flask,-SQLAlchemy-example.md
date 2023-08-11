@@ -86,22 +86,23 @@ There is a reasonably well commented example of this technique in this repl [SQL
 `p = Person(ssn, first_name, last_name, gender, age, image_url)#add image url`
 1. Create two folders static and uploads (uploads inside static) Case sensitive!
 1. In the people.html file, we add extra code to loop through any images when we visit the people page.
-```
-Example using a loop below:
-  {# Jinja loop, almost like Python #}
-  {# set - used to create a variable #}
-  {# if is string - is used as not all the url variables have a value #}
-  {# {{url}}  is used to access the the url} #}
+    ```
+    Example using a loop below:
+    {# Jinja loop, almost like Python #}
+    {# set - used to create a variable #}
+    {# if is string - is used as not all the url variables have a value #}
+    {# {{url}}  is used to access the the url} #}
     {% for result in query_results %}
         <li>{{ result}}</li>
-  {% if result.get_url() is string%}
-  {% set url =  "/static/uploads/" + result.get_url() %}
-  <img src= {{url}} alt="my image" width="120" height="180" />
-  {% endif %}
+    {% if result.get_url() is string%}
+    {% set url =  "/static/uploads/" + result.get_url() %}
+    <img src= {{url}} alt="my image" width="120" height="180" />
+    {% endif %}
     {% endfor %}
-```
+    ```
 1. The add person page has the image upload html added
 `<input type="file" name="image">`
+
 ![Screenshot from 2023-08-11 15-08-43](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cb25cd9e-adba-44c4-aaef-f38f30d546ad)
 
 Image of folder structure
