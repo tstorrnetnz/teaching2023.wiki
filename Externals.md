@@ -25,13 +25,12 @@ Big data is often characterised by the three V's, which are:
 1. Velocity - data is continually being created at a great rate
 1. Variability - there are many types of data - text, numbers, files, images etc
 
-***
+
 
 > For you to do:
 > 1. Read this page  - a general introduction to big data [What's the big picture](https://www.csfieldguide.org.nz/en/chapters/big-data/whats-the-big-picture/) and then this page [Big Data and The Three Vs](https://www.csfieldguide.org.nz/en/chapters/big-data/the-three-vs/)
 > 1. Watch the youtube video above - while watching it spot where the three V's are.
 > 1. Find a parent/friend and explain to them what big data is - include the 3 V's as well as any opportunities and challenges and things you found interesting - you will need to do this in the external!
 
-***
 
 
