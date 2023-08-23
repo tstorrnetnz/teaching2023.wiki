@@ -63,4 +63,6 @@ Algorithms - often hidden analyse the data based on the past (the data - as all 
 
 This great TED Talk explains this in more detail [The era of blind faith in big data must end | Cathy O'Neil](https://www.youtube.com/watch?v=_2u_eHHzRto) - It is a must watch. Other examples include where medical data has not been collected across multiple ethnic groups or where economic deprivation means that purchasing data has in-built bias towards the economically better off.
 
+### Storing data
+
 
