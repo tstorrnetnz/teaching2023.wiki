@@ -32,5 +32,14 @@ Big data is often characterised by the three V's, which are:
 > 1. Watch the youtube video above - while watching it spot where the three V's are.
 > 1. Find a parent/friend and explain to them what big data is - include the 3 V's as well as any opportunities and challenges and things you found interesting - you will need to do this in the external!
 
+## Sources of Data
+
+Sources of data include:
+* Social media platforms (Facebook, Twitter/X, Reddit, Tik Tok etc)
+* Purchasing data (Amazon, Aliexpress etc)
+* Cellphone data (Geolocation)
+* Search engine data
+* Medical data
+* Internet of things data
 
 
