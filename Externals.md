@@ -52,7 +52,9 @@ The above data sources can be grouped into 3 categories:
 
 Can you spot which is which from our list of data sources?
 
-An 
+Overview of [ Sources of Big Data ](https://www.youtube.com/watch?v=a_MqK13eg6I) (9 min)
+
+and [ Sources of Big Data: Where does it come from? ](https://www.youtube.com/watch?v=4yYsQw4ampc) (1 min)
 
 ## Challenges of Big Data
 ### Bias
@@ -61,7 +63,7 @@ What data you choose to collect and how you analyse it is subject to human bias.
 
 Algorithms - often hidden analyse the data based on the past (the data - as all data is about the past) and success criteria. How do we know that the algorithms can successfully predict the future?
 
-This great TED Talk explains this in more detail [The era of blind faith in big data must end | Cathy O'Neil](https://www.youtube.com/watch?v=_2u_eHHzRto) - It is a must watch. Other examples include where medical data has not been collected across multiple ethnic groups or where economic deprivation means that purchasing data has in-built bias towards the economically better off.
+This great TED Talk explains this in more detail [The era of blind faith in big data must end | Cathy O'Neil](https://www.youtube.com/watch?v=_2u_eHHzRto) (13 min) - It is a must watch. Other examples include where medical data has not been collected across multiple ethnic groups or where economic deprivation means that purchasing data has in-built bias towards the economically better off.
 
 ### Storing data
 
