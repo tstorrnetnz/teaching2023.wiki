@@ -40,9 +40,27 @@ Sources of data include:
 * Cellphone data (Geolocation)
 * Search engine data
 * Medical data
-* Internet of things data (examples include Fit Bit, Ring Security Devices, Appliances - Fridges, irrigation devices, weather stations etc)
+* Internet of Things (IoT) data (examples include Fit Bit, Ring Security Devices, Appliances - Fridges, irrigation devices, weather stations etc)
 * Sensors (environmental data - weather/geo/waves/atmospheric)
 
 Think of the 3 V's in the context of the above list - the volume, variety and velocity of data is difficult to imagine!
+
+The above data sources can be grouped into 3 categories:
+* Machine data - automatically generated in a structured format
+* Social Data - eg.from social networks - often unstructured
+* Transactional data - purchasing/investment data
+
+Can you spot which is which from our list of data sources?
+
+An 
+
+## Challenges of Big Data
+### Bias
+
+What data you choose to collect and how you analyse it is subject to human bias. This means that the conclusions you draw from the data may not be valid, or accurate in all contexts.
+
+Algorithms - often hidden analyse the data based on the past (the data - as all data is about the past) and success criteria. How do we know that the algorithms can successfully predict the future?
+
+This great TED Talk explains this in more detail [The era of blind faith in big data must end | Cathy O'Neil](https://www.youtube.com/watch?v=_2u_eHHzRto) - It is a must watch. Other examples include where medical data has not been collected across multiple ethnic groups or where economic deprivation means that purchasing data has in-built bias towards the economically better off.
 
 
