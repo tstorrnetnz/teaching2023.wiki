@@ -58,4 +58,33 @@ Relevant implications at least 3, better if 4(x3 or 4 1 paragraph each) [(more d
 
 1 paragraph is about at least 7-8 sentences about minimum 8 lines.
 
+## Comments
 
+You are required to comment your code! Commenting contributes greatly to sustainability - one of the relevant implications - as it makes it easier to maintain your code. Imagine looking at your code a year from now. How would you begin to understand it? I have found the most useful comments to be class level comments as they describe what each class does. Any programmer should be able to decode if/while for etc, but working out the overall purpose of a class is helped greatly by good commenting. A few examples are given below.
+
+```
+"""
+Games' Match renderer written by NAME HERE.
+
+This program takes a Game ID and Round ID as an input it then pulls the specified .gamelog file from a S3 bucket
+and extracts a list representation of each Turn from said file. After this is complete it then loops through each turn
+converting it into a PNG image and saving to disk. After all turns have been rendered it then combines all of these
+images into a video and uploads that to a different S3 bucket.
+"""
+
+```
+
+
+
+```
+def check_gid_input(value):
+    """
+    This Function checks the game ID against the Kekule Games Server to ensure that the supplied game actually exists.
+    If the ID does NOT exist it raises an argparse error
+
+    :param value: Input Game ID
+    :type value: str
+    :return: Input Game ID
+    :rtype: int
+    """
+```
