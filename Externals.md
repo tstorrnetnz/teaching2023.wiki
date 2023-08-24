@@ -72,5 +72,6 @@ To help prevent bias:
 * Long-term effect of algorithms - what are the feedback loops?
 
 ### Storing data
+Storing these vast amounts of data can be a problem - cloud storage is the obvious answer. Alongside this security and privacy must also be considered.
 
 
