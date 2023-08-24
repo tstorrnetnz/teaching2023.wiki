@@ -79,7 +79,7 @@ images into a video and uploads that to a different S3 bucket.
 ```
 def check_gid_input(value):
     """
-    This Function checks the game ID against the Kekule Games Server to ensure that the supplied game actually exists.
+    This Function checks the game ID against the Games Server to ensure that the supplied game actually exists.
     If the ID does NOT exist it raises an argparse error
 
     :param value: Input Game ID
