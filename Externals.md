@@ -74,4 +74,6 @@ To help prevent bias:
 ### Storing data
 Storing these vast amounts of data can be a problem - cloud storage is the obvious answer. Alongside this security and privacy must also be considered.
 
+### Structured vs unstructured data
+Data can also be categorised in to how structured it is. Structured data has definite fields of a particular type and range that describe the 'item' e.g. name, age, gender etc. Unstructured data is much more variable, e.g. an audio recording of some one talking. Unstructured data will need processing before it can be analysed.
 
