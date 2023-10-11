@@ -170,3 +170,5 @@ For the project external
 [2020](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2020/91909-exm-2020.pdf)
 
 [2019](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2019/91909-exm-2019.pdf)
+
+[NZQA page including past reports and exemplars](https://www.nzqa.govt.nz/ncea/assessment/view-detailed.do?standardNumber=91909)
