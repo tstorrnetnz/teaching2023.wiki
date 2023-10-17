@@ -128,8 +128,9 @@ The development process includes:
 * Improvements
 
 Tools include:
-* Github
-* Netbeans any other editor
+* Github Kanban board
+* Github code repository
+* Replit
 * Any other programme
 
 Techniques include:
