@@ -82,7 +82,7 @@ Data can also be categorised in to how structured it is. Structured data has def
 ### Analysing Big data
 
 So how are we able to find out what the data means? To do this we have to analyse it using a variety of techniques.
-### Association Rule Learning
+#### Association Rule Learning
 This is where correlations between sets of data are noted. For example it might be that certain things happen at particular times or locations - e.g. car accidents at particular times of the day.
 
 Algorithms such as [Apriori](https://en.wikipedia.org/wiki/Apriori_algorithm) can analyse big datasets of retail transactions for frequent and important item sets and generate these association rules. A famous example of such a retail market basket analysis is a study that discovered that between 5:00 and 7:00 p.m. customers of a convenience store often [bought beer and diapers together](http://canworksmart.com/diapers-beer-retail-predictive-analytics/).
@@ -91,18 +91,18 @@ Of course in big data the amount of data that needs to be analysed is huge. Amaz
 
 Just remember that correlation does not equal causation.
 
-### Sentiment Analysis
+#### Sentiment Analysis
 This aims to categorise how people feel (their opinion) about something. This can be done by analysing the words used in response to something, as some words are recognised to be positive and others negative.
 
-### Network Analysis
+#### Network Analysis
 This looks at the connections between individual data points, for example:
 * Social Network Analysis -who is friends with who or friends of friends etc - or who comments on who etc
 * Webpage Network analysis - this is used by search engines to rank pages for search results. It includes how pages link to each other, with links from 'good' pages being weighted more than links from 'bad' pages.
 
-### Parallel Computing
+#### Parallel Computing
 To make the analysis of big data faster, parallel computing is used. This allows multiple calculations to be made at the same time, by multiple processors.
 
-### Data Stream Analysis
+#### Data Stream Analysis
 Rather than analysing data of older/historical events, data stream analysis analyses data as it is happening - while the data is still a datastream. For example, fine tuning the advertising on a webpage as you are browsing the actual site.
 
 
