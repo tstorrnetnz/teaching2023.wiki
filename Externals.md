@@ -5,7 +5,9 @@ The externals (quick reminder 2 * 3 credits each), are a DCAT (digital test at s
 
 Week of 16 October 2023
 
-## Introduction
+## 91908 Big Data
+
+### Introduction
 
 Big data is the collection and analysis of massive amounts of digital data from a range of sources. Big data presents its own challenges and opportunities. This topic is of interest and concern for everyone. We will cover:
 1. What is big data?
@@ -14,11 +16,11 @@ Big data is the collection and analysis of massive amounts of digital data from 
 1. Ethical considerations
 1. Future implications of big data
 
-## What is big data
+### What is big data
 
 A great introduction to big data can be found in this [Kenneth Cukier: Big data is better data](https://www.youtube.com/watch?v=8pHzROP1D-w) (16 minutes) - watch this as we will refer to it in a moment.
 
-## The three V's of big data and how to overcome them
+### The three V's of big data and how to overcome them
 
 Big data is often characterised by the three V's, which are:
 1. Volume  - there is a huge amount of data, often millions of individual data points
@@ -32,7 +34,7 @@ Big data is often characterised by the three V's, which are:
 > 1. Watch the youtube video above - while watching it spot where the three V's are.
 > 1. Find a parent/friend and explain to them what big data is - include the 3 V's as well as any opportunities and challenges and things you found interesting - you will need to do this in the external!
 
-## Sources of Data
+### Sources of Data
 
 Sources of data include:
 * Social media platforms (Facebook, Twitter/X, Reddit, Tik Tok etc)
@@ -56,8 +58,8 @@ Overview of [ Sources of Big Data ](https://www.youtube.com/watch?v=a_MqK13eg6I)
 
 and [ Sources of Big Data: Where does it come from? ](https://www.youtube.com/watch?v=4yYsQw4ampc) (1 min)
 
-## Challenges of Big Data
-### Bias
+### Challenges of Big Data
+#### Bias
 
 What data you choose to collect and how you analyse it is subject to human bias. This means that the conclusions you draw from the data may not be valid, or accurate in all contexts.
 
@@ -71,13 +73,13 @@ To help prevent bias:
 * Data accuracy check - consider the errors in data
 * Long-term effect of algorithms - what are the feedback loops?
 
-### Storing data
+#### Storing data
 Storing these vast amounts of data can be a problem - cloud storage is the obvious answer. Alongside this security and privacy must also be considered.
 
-### Structured vs unstructured data
+#### Structured vs unstructured data
 Data can also be categorised in to how structured it is. Structured data has definite fields of a particular type and range that describe the 'item' e.g. name, age, gender etc. Unstructured data is much more variable, e.g. an audio recording of some one talking. Unstructured data will need processing before it can be analysed.
 
-## Analysing Big data
+### Analysing Big data
 
 So how are we able to find out what the data means? To do this we have to analyse it using a variety of techniques.
 ### Association Rule Learning
